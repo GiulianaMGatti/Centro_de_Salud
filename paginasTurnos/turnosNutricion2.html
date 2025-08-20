@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../estilos.css" type="text/css">
+    <title>CSM | Turnos Nutrición</title>
+
+</head>
+<body>
+    <div id="encabezado">
+        <img id="logoSecretaria" src="../imagenes/imagenPrincipal.jpg" alt="Centro de Salud Municipal">
+        <h1>Centro de Salud Municipal</h1> 
+        <img id="logoMunicipalidad" src="../imagenes/imagenMunicipalidad.jpg">  
+    </div>
+
+    <div id="encabezadoMedicoTurno"> 
+        <h1>Solicitar Turno con la profesional Lic.Antonela Maccaronni </h1>
+        <img id="imagenMedicoTurno" src="../imagenes/medicos/antonelaMaccaronni.jpg" >
+    </div>
+
+
+    <form action="turnoSolicitado.html" id="formularioTurno" method="get">
+        <label for="nombre">Nombre y Apellido:</label>
+        <input type="text" name="nombre" required>
+
+        <label for="dni">DNI:</label>
+        <input type="text" name="dni" required>
+
+        <label for="telefono">Teléfono:</label>
+        <input type="text" name="telefono" required>
+
+        <label for="fecha">Fecha del Turno:</label>
+        <input type="date" name="fecha" required>
+
+        <label for="hora">Hora del Turno:</label>
+        <input type="time" name="hora" required>
+
+        <button id="botonEnviarTurno">Solicitar Turno</button>
+    </form>
+
+    <div >
+        <button id="botonVolver"><a href="../index.html">Volver a la Página Principal</a></button>
+    </div>
+
+</body>
+
+<footer id="piePagina">
+    <p>Centro de Salud Municipal - Todos los derechos reservados - Municipalidad de Carlos Tejedor</p>
+</footer>
+
+</html>

@@ -1,0 +1,436 @@
+html, body {
+    height: 100%;
+    margin: 0; 
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden; 
+}
+
+#contenedor {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-self: stretch;
+    width: 100%;
+    gap: 10px;
+    margin-bottom: 10px;
+
+}
+#sistemaGestionTitulo{
+    justify-content: center;
+    font-family: poppins, sans-serif;
+    background-color: lightgray;
+    text-align: center;
+    color: #333;
+    padding: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    box-shadow: #939393 0px 0px 5px;
+}
+
+#especialidades {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #e9e3e3;
+    padding: 13px;
+    width: 23%;
+    margin: 15px;
+    box-shadow: #333 0px 0px 20px;
+}
+
+
+
+#especialidadMedicaTitulo {
+    font-family: poppins, sans-serif;
+    text-align: center;
+    color: #333;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 15px;
+    width: 100%;
+    border-bottom: #a4a3a3 solid 2px;
+
+   
+}
+
+#botones {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 10px;
+}
+
+#boton_especialidad {
+    margin-top: 10px;
+    padding: 5px;
+    font-family: poppins, sans-serif;
+    text-align: center;
+    font-size: 90%;
+    background-color: #5e5e5e;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    box-shadow:#333 0px 0px 5px;
+}
+
+#boton_contacto {
+    margin-top: 40px;
+    padding: 5px;
+    font-family: poppins, sans-serif;
+    text-align: center;
+    font-size: 100%;
+    font-weight: bold;
+    background-color: #062075d5;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    box-shadow:#333 0px 0px 5px;
+}
+
+#contactoTexto {
+    font-family: poppins, sans-serif;
+    text-align: center;
+    color: #333;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 15px;
+    width: 100%;
+}
+
+#logoSecretaria {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 22%;
+}
+#logoSecretaria img {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+#logoMunicipalidad {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 19%;
+    margin-top: 10px;
+    margin-right: 25px;
+
+}
+#logMunicipalidad img {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+#imagenIntegral {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+
+#imagenIntegral img {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+}
+
+a {
+    font-family: poppins, sans-serif;
+    font-size: 15px;
+    text-decoration: none;
+    color: #fdfdfd;
+}
+
+#encabezado {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    align-items: flex-start;
+    gap: 20px;
+    box-shadow: #333 0px 0px 20px;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+
+}
+
+h1 {
+    font-family: poppins, sans-serif;
+    text-align: center;
+    color: #333;
+    margin: auto;
+}
+
+h3 {
+    font-family: poppins, sans-serif;
+    background-color: lightgray;
+    text-align: center;
+    color: #333;
+    padding: 8px;
+    font-size: 20px;
+    font-weight: bold;
+    box-shadow: #939393 4px 4px 5px;
+}
+
+h4 {
+    font-family: poppins, sans-serif;
+    text-align: center;
+    color: #333;
+    padding: 5px;
+    font-size: 22px;
+    font-weight: bold;
+
+}
+
+#tablaMedicos {
+    font-family: poppins, sans-serif;
+    background-color: rgb(255, 255, 255);
+    border-collapse: collapse;
+    table-layout: auto;
+    width: auto;
+    margin: 0 auto;
+    margin-bottom: 20px;
+    box-shadow: #6c6a6a 0px 0px 20px;
+    border-radius: 20px ;
+}
+.encabezadoTabla {
+    font-family: poppins, sans-serif;
+    text-align: center;
+    color: #e6dede;
+    font-size: 15px;
+    font-weight: bold;
+    margin: 5px;
+
+}
+#tablaMedicos th {
+    background-color: rgb(90, 89, 89);
+    color: #eee7e7;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 5px;
+
+}
+
+#tablaMedicos td {
+
+    text-align: center;
+    vertical-align: middle;
+    width: auto;
+}
+
+.imagenMedico {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    object-fit: contain;
+    border-radius: 20px;
+
+}
+
+#tablaMedicos td:first-child{
+    width: 120px;
+    max-width: 120px;
+    padding: 10px;
+}
+
+#nombreMedico {
+    font-family: poppins, sans-serif;
+    text-align: center;
+    color: #000000;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 8px;
+}
+
+#tablaMedicos td .renglon {
+    width: 100%;
+    border-bottom: #bebcbc solid 1px;
+    padding: 5px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+#tablaMedicos td .renglon:last-child {
+    border-bottom: none;
+}
+
+#botonVolver {    
+    display: block;
+    font-family: poppins, sans-serif;
+    margin: auto;
+    text-align: center;
+    font-size: 80%;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 20%;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: rgb(86, 87, 87);
+}
+
+#botonTurno {
+    font-family: poppins, sans-serif;
+    text-align: center;
+    font-size: 10%;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 80%;
+    padding: 5px;
+    background-color: rgb(168, 170, 170);
+    margin: 10px;
+}
+
+#encabezadoMedicoTurno {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background-color: #c5c3c3;
+    padding: 20px;
+    width: 100vw;
+    box-sizing: border-box;
+    margin-top: 50px;
+}
+
+#encabezadoMedicoTurno h1  {
+    font-family: poppins, sans-serif;
+    color: #373737;
+    font-size: 25px;
+    margin: 0;
+    text-align: left;
+    margin-left: 20px;
+}
+
+#imagenMedicoTurno {
+    position: absolute;
+    right: 100px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 0 auto;
+    z-index: 2;
+    border: #5e5d5d solid 2px;
+}
+
+
+#formularioTurno {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    background-color: #e8e8e8;
+    padding: 20px;
+    box-shadow: #9f9f9f 0px 0px 20px;
+    width: 30%;
+    margin: auto;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+label {
+    font-family: poppins, sans-serif;
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 1px;
+    margin-top: 10px;
+
+}
+
+input {
+    font-family: poppins, sans-serif;
+    font-size: 15px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin-bottom: 5px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#botonEnviarTurno {
+    font-family: poppins, sans-serif;
+    text-align: center;
+    font-size: 100%;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    padding: 10px;
+    margin-top: 20px;
+    background-color: rgb(34, 119, 168);
+    color: #fff;
+}
+
+#turnoExitoso p{
+    font-family: poppins, sans-serif;
+    text-align: center;
+    color: #e7e5e5;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 8px;
+    margin-top: 5px;
+    background-color: rgb(34, 119, 168);
+}
+
+#turnoExitoso h4{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    width: 30%;
+    margin: auto;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#contenedorDatosTurno {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    background-color: #e8e8e8;
+    padding: 15px;
+    box-shadow: #9f9f9f 0px 0px 20px;
+    width: 30%;
+    margin: auto;
+    margin-top: 20px;
+    margin-bottom: 20px
+}
+
+ul {
+    font-family: poppins, sans-serif;
+    align-content: center;
+    text-align: justify;
+    font-size: 18px;
+    color: #201f1f;
+    padding: 1px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#piePagina {
+    font-family: poppins, sans-serif;
+    color: #929292;
+    font-size: 70%;
+    font-weight: bold;
+    margin-top: auto;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #333;
+    text-align: center;
+}
+
+
